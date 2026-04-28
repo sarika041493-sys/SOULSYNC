@@ -1,0 +1,73 @@
+.auth-bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(-45deg,#0f0c29,#302b63,#24243e);
+  background-size: 400% 400%;
+  animation: bg 10s infinite ease-in-out;
+}
+
+@keyframes bg {
+  0% {background-position:0% 50%;}
+  50% {background-position:100% 50%;}
+  100% {background-position:0% 50%;}
+}
+
+.auth-card {
+  background: rgba(0,0,0,0.7);
+  padding: 25px;
+  border-radius: 12px;
+  width: 300px;
+  text-align: center;
+  color: white;
+}
+
+.auth-card input {
+  width: 100%;
+  margin: 8px 0;
+  padding: 10px;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 10px;
+  background: #7c6ef5;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.auth-card button:hover {
+  transform: scale(1.05);
+}
+
+.animate {
+  animation: pop 0.5s ease-in-out;
+}
+
+@keyframes pop {
+  from {transform: scale(0.9); opacity: 0;}
+  to {transform: scale(1); opacity: 1;}
+}
+
+.dashboard-bg {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0d0d14;
+  color: white;
+}
+
+.mood-row button {
+  margin: 5px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.active-mood {
+  background: #7c6ef5;
+  color: white;
+}
